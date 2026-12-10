@@ -327,10 +327,6 @@ python3 creditcard2stix.py --input_csv tests/same_card_appears_twice.csv
 * To generate STIX 2.1 Objects: [stix2 Python Lib](https://stix2.readthedocs.io/en/latest/)
 * The STIX 2.1 specification: [STIX 2.1 docs](https://docs.oasis-open.org/cti/stix/v2.1/stix-v2.1.html)
 
-## Support
-
-[Minimal support provided via the DOGESEC community](https://community.dogesec.com/).
-
 ## License
 
 [Apache 2.0](/LICENSE).
